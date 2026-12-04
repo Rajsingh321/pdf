@@ -27,7 +27,7 @@ st.markdown(
         <img
             src="data:image/png;base64,{logo_b64}"
             alt="Logo"
-            style="width: clamp(64px, 14vw, 96px); height: clamp(64px, 14vw, 96px); object-fit: cover; border-radius: 12px;"
+            style="width: clamp(110px, 22vw, 180px); height: clamp(110px, 22vw, 180px); object-fit: cover; border-radius: 12px;"
         />
     </div>
     """,
