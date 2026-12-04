@@ -5,14 +5,37 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_community.vectorstores import Chroma
 from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_groq import ChatGroq
+import base64
 
 st.set_page_config(
     page_title="My PDF AI Assistant",  # Browser tab title
     page_icon="logo.png",  # Browser tab favicon (or use an emoji like "📄")
     layout="wide",
 )
-st.logo("logo.png")  # Displays logo in top-left header / sidebar
+
+
+def get_base64_image(image_path: str) -> str:
+  with open(image_path, "rb") as f:
+    return base64.b64encode(f.read()).decode()
+
+
+logo_b64 = get_base64_image("logo.png")
+
+st.markdown(
+    f"""
+    <div style="display: flex; justify-content: center; align-items: center; margin-top: 0.25rem; margin-bottom: 0.5rem;">
+        <img
+            src="data:image/png;base64,{logo_b64}"
+            alt="Logo"
+            style="width: clamp(64px, 14vw, 96px); height: clamp(64px, 14vw, 96px); object-fit: cover; border-radius: 12px;"
+        />
+    </div>
+    """,
+    unsafe_allow_html=True,
+)
+
 st.title("My PDF AI Assistant")
+
 
 uploaded_file = st.file_uploader("Upload your PDF file", type=["pdf"])
 
