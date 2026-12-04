@@ -6,8 +6,13 @@ from langchain_community.vectorstores import Chroma
 from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_groq import ChatGroq
 
-st.set_page_config(page_title="📄 PDF Q&A Agent", page_icon="🤖")
-st.title("📄 Ask Questions from your PDF with AI")
+st.set_page_config(
+    page_title="My PDF AI Assistant",  # Browser tab title
+    page_icon="logo.png",  # Browser tab favicon (or use an emoji like "📄")
+    layout="wide",
+)
+st.logo("logo.png")  # Displays logo in top-left header / sidebar
+st.title("My PDF AI Assistant")
 
 uploaded_file = st.file_uploader("Upload your PDF file", type=["pdf"])
 
