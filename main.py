@@ -37,7 +37,7 @@ if uploaded_file:
     query = st.text_input("Enter your question:")
 
     if query:
-        docs = retriever.get_relevant_documents(query)
+        docs = retriever.invoke(query)
         context = " ".join([doc.page_content for doc in docs])
 
         prompt = f"""
