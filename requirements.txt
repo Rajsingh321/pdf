@@ -10,4 +10,3 @@ sentence-transformers>=2.6.0
 pypdf
 huggingface-hub
 tqdm
-base64
