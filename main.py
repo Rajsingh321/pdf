@@ -30,7 +30,7 @@ st.markdown(
             style="width: clamp(110px, 22vw, 180px); height: clamp(110px, 22vw, 180px); object-fit: cover; border-radius: 12px;"
         />
     </div>
-    <h1 style="text-align: center; margin-top: 0;">My AI Assistant</h1>
+    <h1 style="text-align: center; margin-top: 0;">My PDF AI Assistant</h1>
     """,
     unsafe_allow_html=True,
 )
